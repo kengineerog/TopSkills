@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "web-research-workflow",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/web-research-workflow",
+  "branch": "main",
+  "sha": "d47baa49e9bc4aade87ce1f11c1213a19efa3de8",
+  "source": "manual"
+}

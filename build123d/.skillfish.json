@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "build123d",
+  "owner": "rawwerks",
+  "repo": "vibecad",
+  "path": "plugins/build123d/skills/build123d",
+  "branch": "main",
+  "sha": "066a242082d7c4314e3f594f904290323dc1901e",
+  "source": "manual"
+}

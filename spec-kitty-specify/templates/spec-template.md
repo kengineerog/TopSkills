@@ -1,0 +1,1 @@
+../../../assets/templates/spec-template.md

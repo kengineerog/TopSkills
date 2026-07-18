@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-tasks-finalize",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-tasks-finalize",
+  "branch": "main",
+  "sha": "679a1e5797a31906bd284e388e84cc1163dae93d",
+  "source": "manual"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "brainstorm",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/brainstorm",
+  "branch": "main",
+  "sha": "70e92b80cfd2f68827a1549d56e56ae26dd73ceb",
+  "source": "manual"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "code-review-playbook",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/code-review-playbook",
+  "branch": "main",
+  "sha": "070e394eba0772ae93daa41ea59b435959965e39",
+  "source": "manual"
+}

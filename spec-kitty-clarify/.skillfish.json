@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-clarify",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-clarify",
+  "branch": "main",
+  "sha": "492dab46b3ca7e74a0d40e57b7ccc2152292cf15",
+  "source": "manual"
+}

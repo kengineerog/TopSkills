@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-merge",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-merge",
+  "branch": "main",
+  "sha": "0d5977225a23b7a94c68ba18636dac3004cac8ec",
+  "source": "manual"
+}

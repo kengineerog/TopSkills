@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-analyze",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-analyze",
+  "branch": "main",
+  "sha": "2367f0bfb5233fc8d2e2a85009b282b6d6f54b9a",
+  "source": "manual"
+}

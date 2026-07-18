@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "assess",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/assess",
+  "branch": "main",
+  "sha": "4acfcda7d9c2a13ecf743a7ed1cb21e1ec944daa",
+  "source": "manual"
+}

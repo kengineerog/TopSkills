@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-tasks-outline",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-tasks-outline",
+  "branch": "main",
+  "sha": "c16fb394116d98191055962f6b2d74987318b283",
+  "source": "manual"
+}

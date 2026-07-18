@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "code-review",
+  "owner": "hongbietcode",
+  "repo": "synthetic-claude",
+  "path": "plugins/basic-workflow/skills/code-review",
+  "branch": "main",
+  "sha": "a0d2d17fc5078c6bd49bafb91bae091bc70dc30f",
+  "source": "manual"
+}

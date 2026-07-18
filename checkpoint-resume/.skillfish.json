@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "checkpoint-resume",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/checkpoint-resume",
+  "branch": "main",
+  "sha": "5ba698028a6209afcf77ca6fe1794ffe03d21ac0",
+  "source": "manual"
+}

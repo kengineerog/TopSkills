@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "ui-components",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/ui-components",
+  "branch": "main",
+  "sha": "7e49a728917565932c5fcaa8a09d94d1f2a64425",
+  "source": "manual"
+}

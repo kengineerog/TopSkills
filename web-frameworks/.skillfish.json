@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "web-frameworks",
+  "owner": "hongbietcode",
+  "repo": "synthetic-claude",
+  "path": "plugins/basic-workflow/skills/web-frameworks",
+  "branch": "main",
+  "sha": "cfb924e9ae1a62326ca3eecb897f8089927b18dd",
+  "source": "manual"
+}

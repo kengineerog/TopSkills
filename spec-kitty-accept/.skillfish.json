@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-accept",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-accept",
+  "branch": "main",
+  "sha": "73079dcd924e9d06c22d531f78689f3d3d8b244d",
+  "source": "manual"
+}

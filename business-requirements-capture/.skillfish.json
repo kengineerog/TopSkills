@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "business-requirements-capture",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/exploration-cycle-plugin/skills/business-requirements-capture",
+  "branch": "main",
+  "sha": "fd670658d37e982b9c994b32b8fc8e5133c197a3",
+  "source": "manual"
+}

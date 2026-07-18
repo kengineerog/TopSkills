@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "humanize",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/voice-writer/skills/humanize",
+  "branch": "main",
+  "sha": "82be3f20ad953ac8645b2f1ad0e44ffdd816eb7d",
+  "source": "manual"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "debugging",
+  "owner": "hongbietcode",
+  "repo": "synthetic-claude",
+  "path": "plugins/basic-workflow/skills/debugging",
+  "branch": "main",
+  "sha": "487a5859f114299fa72c890508953e4697d955c0",
+  "source": "manual"
+}

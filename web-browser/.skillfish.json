@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "web-browser",
+  "owner": "mitsuhiko",
+  "repo": "agent-stuff",
+  "path": "skills/web-browser",
+  "branch": "main",
+  "sha": "d82f4742afc20e4f2168abff8cfa1ca2d1165b5b",
+  "source": "manual"
+}

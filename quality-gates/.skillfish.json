@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "quality-gates",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/quality-gates",
+  "branch": "main",
+  "sha": "40b6b4543fbd96059d686a215315090a9e4af84b",
+  "source": "manual"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "quick-research",
+  "owner": "hongbietcode",
+  "repo": "synthetic-claude",
+  "path": "plugins/productivity-kit/skills/quick-research",
+  "branch": "main",
+  "sha": "7ab2feb3edb3fad86065736561f68d5f445855a7",
+  "source": "manual"
+}

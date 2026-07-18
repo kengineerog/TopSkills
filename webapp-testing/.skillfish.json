@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "webapp-testing",
+  "owner": "hongbietcode",
+  "repo": "synthetic-claude",
+  "path": "plugins/dev-tools/skills/webapp-testing",
+  "branch": "main",
+  "sha": "a44389fe22b35b7673afe1773c5d13dcda2826a6",
+  "source": "manual"
+}

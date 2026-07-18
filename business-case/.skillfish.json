@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "business-case",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/business-case",
+  "branch": "main",
+  "sha": "cf824b5201d0be6cf30cbd390376605db3c71ad6",
+  "source": "manual"
+}

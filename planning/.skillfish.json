@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "planning",
+  "owner": "hongbietcode",
+  "repo": "synthetic-claude",
+  "path": "plugins/basic-workflow/skills/planning",
+  "branch": "main",
+  "sha": "2373df01c277be40c4a5a4ad67b3a14d92a73f3a",
+  "source": "manual"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-sync-plugin",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-sync-plugin",
+  "branch": "main",
+  "sha": "68afa83882f7133064963f3f726be7b55c57e235",
+  "source": "manual"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "animation-motion-design",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/animation-motion-design",
+  "branch": "main",
+  "sha": "202d25cd5dddd54239b07e66439bb1e2f81e379a",
+  "source": "manual"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-checklist",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-checklist",
+  "branch": "main",
+  "sha": "fafbcec757ec6181ff43f7632c3416f1a02435ef",
+  "source": "manual"
+}

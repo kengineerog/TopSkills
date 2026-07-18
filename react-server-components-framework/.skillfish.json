@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "react-server-components-framework",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/react-server-components-framework",
+  "branch": "main",
+  "sha": "d99e1048883b1bcb41120264746a2adefa426f44",
+  "source": "manual"
+}

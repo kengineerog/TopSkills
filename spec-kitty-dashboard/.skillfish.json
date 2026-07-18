@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-dashboard",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-dashboard",
+  "branch": "main",
+  "sha": "c1772c3b55cf0292319c06fdb5cf4416ca98f98f",
+  "source": "manual"
+}

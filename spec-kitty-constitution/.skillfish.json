@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-constitution",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-constitution",
+  "branch": "main",
+  "sha": "c3ec6b1779dde8a4a05d160e2be818a313fbd5e6",
+  "source": "manual"
+}

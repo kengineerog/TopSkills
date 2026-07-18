@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-tasks-packages",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-tasks-packages",
+  "branch": "main",
+  "sha": "67e60010707171b4fa9a6a70c89674b11fd779ba",
+  "source": "manual"
+}

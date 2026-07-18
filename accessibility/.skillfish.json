@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "accessibility",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "src/skills/accessibility",
+  "branch": "main",
+  "sha": "61ede66d60b3d8dc018cbf933b66fe86e8c7ad9e",
+  "source": "manual"
+}

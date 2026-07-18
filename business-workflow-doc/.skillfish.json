@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "business-workflow-doc",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/exploration-cycle-plugin/skills/business-workflow-doc",
+  "branch": "main",
+  "sha": "a0a29a62558c6dc0d17240fcea0a6af2e43f875b",
+  "source": "manual"
+}

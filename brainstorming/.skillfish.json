@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "brainstorming",
+  "owner": "hongbietcode",
+  "repo": "synthetic-claude",
+  "path": "plugins/basic-workflow/skills/brainstorming",
+  "branch": "main",
+  "sha": "b02dfc0175dfca0339798c1ff7345f089fa185ee",
+  "source": "manual"
+}

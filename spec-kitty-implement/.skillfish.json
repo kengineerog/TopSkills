@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-implement",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-implement",
+  "branch": "main",
+  "sha": "bc96639813952691dcaaad2dc5e085f813bc9d07",
+  "source": "manual"
+}

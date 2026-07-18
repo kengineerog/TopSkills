@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "performance",
+  "owner": "yonatangross",
+  "repo": "orchestkit",
+  "path": "plugins/ork/skills/performance",
+  "branch": "main",
+  "sha": "e6a2bba67c3992eaaaafc73865f100c35e3b4464",
+  "source": "manual"
+}

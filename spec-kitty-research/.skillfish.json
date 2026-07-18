@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-research",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-research",
+  "branch": "main",
+  "sha": "39148248c119d4450c2fdef72443e816d5f6e7bd",
+  "source": "manual"
+}

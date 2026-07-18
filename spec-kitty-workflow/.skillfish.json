@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "spec-kitty-workflow",
+  "owner": "richfrem",
+  "repo": "agent-plugins-skills",
+  "path": "plugins/spec-kitty-plugin/skills/spec-kitty-workflow",
+  "branch": "main",
+  "sha": "833683d57d055a9e36acc94f25d229a21f0de211",
+  "source": "manual"
+}
